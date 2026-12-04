@@ -1,6 +1,6 @@
 {
  "owner": "citoreh",
- "generated": "2026-12-03T05:05:41.447Z",
+ "generated": "2026-12-04T05:59:19.749Z",
  "count": 45,
  "repos": [
   {
@@ -13,13 +13,13 @@
    "pageDescription": "خط زمانی و دانشنامه‌ای ساخته‌شده از مصاحبه‌های تاریخ شفاهی ایران",
    "tags": [],
    "language": "HTML",
-   "pushed": "2026-11-29",
-   "pushedAt": "2026-11-29T04:40:07Z",
+   "pushed": "2026-12-03",
+   "pushedAt": "2026-12-03T21:23:33Z",
    "fork": false,
    "repo": "https://github.com/citoreh/Tarikh",
    "live": "https://citoreh.github.io/Tarikh/",
    "thumb": "thumbs/Tarikh.jpg",
-   "shotAt": "2026-11-29T14:17:41.874Z"
+   "shotAt": "2026-12-04T05:59:19.724Z"
   },
   {
    "name": "LineLoop",
