@@ -1,8 +1,26 @@
 {
  "owner": "citoreh",
- "generated": "2026-12-09T19:00:23.118Z",
- "count": 45,
+ "generated": "2026-12-10T20:55:24.096Z",
+ "count": 46,
  "repos": [
+  {
+   "name": "khaterat",
+   "title": "خاطرات",
+   "fa": "",
+   "category": "other",
+   "description": "khaterat",
+   "pageTitle": "خاطرات",
+   "pageDescription": "اشخاص، مکان‌ها، سازمان‌ها، موضوعات و تاریخ‌هایی که در این کتاب‌ها آمده‌اند — با پیوند به متن.",
+   "tags": [],
+   "language": "JavaScript",
+   "pushed": "2026-12-10",
+   "pushedAt": "2026-12-10T17:58:00Z",
+   "fork": false,
+   "repo": "https://github.com/citoreh/khaterat",
+   "live": "https://citoreh.github.io/khaterat/",
+   "thumb": "thumbs/khaterat.jpg",
+   "shotAt": "2026-12-10T20:55:24.062Z"
+  },
   {
    "name": "Tarikh",
    "title": "تاریخ شفاهی",
