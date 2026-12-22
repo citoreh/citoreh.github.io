@@ -1,8 +1,26 @@
 {
  "owner": "citoreh",
- "generated": "2026-12-21T13:01:27.569Z",
- "count": 46,
+ "generated": "2026-12-22T12:44:05.486Z",
+ "count": 47,
  "repos": [
+  {
+   "name": "Khatam",
+   "title": "Khatam designer",
+   "fa": "",
+   "category": "other",
+   "description": "Khatam",
+   "pageTitle": "Khatam designer",
+   "pageDescription": "Choose which motif to edit and a material, then tap or drag. Each colour is one rod seen from its end.",
+   "tags": [],
+   "language": "HTML",
+   "pushed": "2026-12-22",
+   "pushedAt": "2026-12-22T05:29:03Z",
+   "fork": false,
+   "repo": "https://github.com/citoreh/Khatam",
+   "live": "https://citoreh.github.io/Khatam/",
+   "thumb": "thumbs/Khatam.jpg",
+   "shotAt": "2026-12-22T12:44:05.451Z"
+  },
   {
    "name": "khaterat",
    "title": "خاطرات",
