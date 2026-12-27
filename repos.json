@@ -1,8 +1,26 @@
 {
  "owner": "citoreh",
- "generated": "2026-12-26T11:43:10.890Z",
+ "generated": "2026-12-27T11:50:18.518Z",
  "count": 47,
  "repos": [
+  {
+   "name": "Tarikh",
+   "title": "تاریخ شفاهی",
+   "fa": "",
+   "category": "other",
+   "description": "Tarikh shafahi",
+   "pageTitle": "تاریخ شفاهی",
+   "pageDescription": "خط زمانی و دانشنامه‌ای ساخته‌شده از مصاحبه‌های تاریخ شفاهی ایران",
+   "tags": [],
+   "language": "HTML",
+   "pushed": "2026-12-26",
+   "pushedAt": "2026-12-26T15:44:11Z",
+   "fork": false,
+   "repo": "https://github.com/citoreh/Tarikh",
+   "live": "https://citoreh.github.io/Tarikh/",
+   "thumb": "thumbs/Tarikh.jpg",
+   "shotAt": "2026-12-27T11:50:18.475Z"
+  },
   {
    "name": "Khatam",
    "title": "Khatam designer",
@@ -38,24 +56,6 @@
    "live": "https://citoreh.github.io/khaterat/",
    "thumb": "thumbs/khaterat.jpg",
    "shotAt": "2026-12-10T20:55:24.062Z"
-  },
-  {
-   "name": "Tarikh",
-   "title": "تاریخ شفاهی",
-   "fa": "",
-   "category": "other",
-   "description": "Tarikh shafahi",
-   "pageTitle": "تاریخ شفاهی",
-   "pageDescription": "خط زمانی و دانشنامه‌ای ساخته‌شده از مصاحبه‌های تاریخ شفاهی ایران",
-   "tags": [],
-   "language": "HTML",
-   "pushed": "2026-12-04",
-   "pushedAt": "2026-12-04T16:15:53Z",
-   "fork": false,
-   "repo": "https://github.com/citoreh/Tarikh",
-   "live": "https://citoreh.github.io/Tarikh/",
-   "thumb": "thumbs/Tarikh.jpg",
-   "shotAt": "2026-12-05T14:25:01.236Z"
   },
   {
    "name": "LineLoop",
